@@ -32,16 +32,18 @@
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
 
+# Stories
+
 ## Viewing Stories
 * As a logged in or logged out user, I want to be able to view a selection of the most recent stories.
 
   * When I'm on the /stories page:
     * I can view the ten most recently posted stories.
-      * So that I can read and interact with the thoughts and memes of my friends.
+      * So that I can read and interact with the stories of users I follow.
 * As a logged in or logged out user, I want to be able to view a specific story and its associated comments and likes.
   * When I'm on the /stories/:id page:
     * I can view the content of the story, as well as the associated comments and likes.
-      * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the comments.
+      * So that I can read and interact with the stories of users I follow.
 
 ## Updating Stories
 * As a logged in user, I want to be able to edit my stories by clicking an Edit button associated with the story anywhere that story appears.
@@ -54,3 +56,30 @@
   * When I'm on the /stories, /stories/:id, or /users/:id/stories pages:
     * I can click "Delete" to permanently delete a story I have posted.
       * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+
+# Likes
+
+## Like Stories
+* As a logged in user, I want to be able to like a story by clicking a Like button associated with the story anywhere that story appears.
+  * When I'm on the /stories, /stories/:id, or /users/:id/stories pages:
+    * I can click "Like" to like the story
+      * And see the number of likes attached to the story.
+
+## Like Comments
+* As a logged in user, I want to be able to like a comment by clicking a Like button associated with the comment anywhere that comment appears.
+  * When I'm on the /story/:id/comments or /comments/:id pages:
+    * I can click "Like" to like the comments
+      * And see the number of likes attached to the comment.
+
+## Unlike Stories
+* As a logged in user, I want to be able to unlike a story by clicking a Like button after it's been liked which is associated with the story anywhere that story appears.
+  * When I'm on the /stories, /stories/:id, or /users/:id/stories pages:
+    * I can click "Like" to Unlike the story
+      * And see the number of likes attached to the story.
+
+## Unlike Comments
+* As a logged in user, I want to be able to Unlike a comment by clicking a Like button after it's been liked which is associated with the story anywhere that story appears.
+  * When I'm on the /story/:id/comments or /comments/:id pages:
+    * I can click "Like" to Unlike the comment
+      * And see the number of likes attached to the comment.
+
