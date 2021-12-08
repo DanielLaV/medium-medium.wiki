@@ -83,3 +83,47 @@
     * I can click "Like" to Unlike the comment
       * And see the number of likes attached to the comment.
 
+# Followers / Feed
+
+## Followers
+* As a logged in user, I want to be able to follow and unfollow users by clicking a Follow/Unfollow button next to their user icon on every story they submit
+  * When I'm on the /stories/:id or /stories pages
+    * I can click "Follow" to follow the user
+      * And see the stories in my feed.
+* As a logged in user, my profile has a list of users I follow
+  * When I'm on the /:myId page
+    * I can view users that I follow
+
+## Feed
+* As a logged in user, I want to see my feed
+  * When I log in to /feed pages
+    * My feed shows a list of stories of users I follow in chronological order
+      * I can view those stories
+* As a user not logged in, I want to see a feed
+  * When I go to / or /stories
+    * My feed shows a list of recent stories
+      * I can view those stories.
+* As a logged in or not logged in user I want to filter my feed by topic
+  * When I go to /stories/topics/:id or /feed/topics/:id
+    * I can enter the topic(s)
+      * And my feed will be sorted by the topic(s).
+
+# Topics
+* As a logged in user I want to add one or more topics to my story
+  * When I post or edit the story to /:id/stories or /stories
+    * I can enter the topics
+      * And my stories show the topics.
+* As a logged in user I want to remove one or more topics from my story
+  * When I edit the story at /:id/stories or /stories
+    * I can remove the topics
+      * And my stories will not show the topic.
+
+# Bookmarks
+* As a logged in user I want to add a story to my Bookmark List
+  * When I visit /stories or /feed
+    * I can click the bookmark button
+      * And the story will be added to my list.
+* As a logged in user I want to remove a story from my Bookmark List
+  * When I visit users/:id/bookmarks
+    * I can click the remove bookmark button
+      * And the story will be removed from my list.
