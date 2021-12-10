@@ -18,6 +18,8 @@
 | title | string | not null |
 | likes | integer | not null |
 
+authorId references users.id
+
 ## Comments
 | column name| data type| detail |
 | ------------- | ------------- | ------------- |
@@ -25,6 +27,10 @@
 | userId | integer | not null, foreign key |
 | storyId | integer | not null, foreign key |
 | content | text | |
+
+userId references users.id
+
+storyId references story.id
 
 ## Likes 
 |column name| data type| detail |
@@ -34,6 +40,12 @@
 | commentId | integer | not null, foreign key |
 | userId | integer | not null, foreign key |
 
+storyId references stories.id
+
+commentId references comments.id
+
+userId references users.id
+
 ## Relationships
 |column name| data type| detail |
 | ------------- | ------------- | ------------- |
@@ -41,11 +53,17 @@
 | followingUserId | integer | not null, foreign key |
 | followerUserId | integer | not null, foreign key |
 
+followingUserId references users.id
+
+followerUserId references 
+
 ##StoryToTopics
 |column name| data type| detail |
 | ------------- | ------------- | ------------- |
 | storyId | integer | not null, primary key |
 | categoryId | integer | not null, foreign key |
+
+categoryId references categories.id
 
 ## CategoriesTopics
 |column name| data type| detail |
