@@ -17,9 +17,11 @@ This page display the 10 most recent stories, as well as a navigation bar with l
 - DELETE /stories/:id/comments
 ## /stories
 This page displays a form with which a logged in user can craft a new story as well as a navigation bar with login/signup or logout buttons.
+- GET /stories/new
 - POST /stories
 ## /stories/:id
 This page displays an individual story with associated comments and likes, as well as a navigation bar with login/signup or logout buttons. If the logged in user owns the story, this page also displays an update and delete button. Logged in users can like the story and comments on this page. They can also comment on the story. The logged in owners of those comments can update or delete them.
+- GET /stories/:id/edit
 - GET /stories/:id
 - POST /stories/:id/likes
 - DELETE /stories/:id/likes
