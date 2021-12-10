@@ -27,3 +27,6 @@ This page displays an individual story with associated comments and likes, as we
 - DELETE /stories/:id/likes
 - POST /stories/:id/comments
 - DELETE /stories/:id/comments
+## /categories/:id
+This page display the 10 stories with the same category, as well as a navigation bar with login/signup or logout buttons. Each story has an update/delete button if it belongs to the currently logged in user. Logged in users can Like or Comment on the stories on this page.
+- GET /categories/:id
