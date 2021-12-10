@@ -13,6 +13,8 @@ This page display the 10 most recent stories, as well as a navigation bar with l
 - GET /
 - POST /stories/:id/likes
 - DELETE /stories/:id/likes
+- POST /stories/:id/comments
+- DELETE /stories/:id/comments
 ## /stories
 This page displays a form with which a logged in user can craft a new story as well as a navigation bar with login/signup or logout buttons.
 - POST /stories
