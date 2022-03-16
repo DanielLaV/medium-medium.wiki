@@ -28,8 +28,7 @@ authorId references users.id
 | storyId | integer | not null, foreign key |
 | content | text | |
 
-userId references users.id
-
+userId references users.id  
 storyId references story.id
 
 ## Likes 
