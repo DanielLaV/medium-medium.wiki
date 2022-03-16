@@ -40,10 +40,8 @@ storyId references story.id
 | commentId | integer | not null, foreign key |
 | userId | integer | not null, foreign key |
 
-storyId references stories.id
-
-commentId references comments.id
-
+storyId references stories.id  
+commentId references comments.id  
 userId references users.id
 
 ## Relationships
@@ -53,11 +51,10 @@ userId references users.id
 | followingUserId | integer | not null, foreign key |
 | followerUserId | integer | not null, foreign key |
 
-followingUserId references users.id
+followingUserId references users.id  
+followerUserId references users.id
 
-followerUserId references 
-
-##StoryToTopics
+## StoryToTopics
 |column name| data type| detail |
 | ------------- | ------------- | ------------- |
 | storyId | integer | not null, primary key |
